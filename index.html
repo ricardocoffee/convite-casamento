@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Casamento - Eikna e Ricardo</title>
+
+<style>
+
+body{
+margin:0;
+background:#f5f5f5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+position:relative;
+width:360px;
+height:640px;
+}
+
+.pagina{
+position:absolute;
+width:100%;
+height:100%;
+}
+
+img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:10px;
+}
+
+.oculto{
+display:none;
+}
+
+.botao{
+position:absolute;
+width:120px;
+height:120px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGINA 1 -->
+<div id="p1" class="pagina">
+<img src="capa.png" onclick="abrir(2)">
+</div>
+
+<!-- PAGINA 2 -->
+<div id="p2" class="pagina oculto">
+<img src="convite.png" onclick="abrir(3)">
+</div>
+
+<!-- PAGINA 3 -->
+<div id="p3" class="pagina oculto">
+
+<img src="menu.png">
+
+<!-- Confirmar presença -->
+<a class="botao" style="top:80px; left:20px;"
+href="https://wa.me/559799034158" target="_blank"></a>
+
+<!-- Localização -->
+<a class="botao" style="top:80px; right:20px;"
+href="https://maps.app.goo.gl/zSL51nyuTbtPviSh9" target="_blank"></a>
+
+<!-- Lista de presentes -->
+<a class="botao" style="top:260px; left:20px;"
+href="#" target="_blank"></a>
+
+<!-- Recado -->
+<a class="botao" style="top:260px; right:20px;"
+href="https://wa.me/5597999034158" target="_blank"></a>
+
+<!-- Noiva -->
+<a class="botao" style="bottom:80px; left:20px;"
+href="https://wa.me/559799034158" target="_blank"></a>
+
+<!-- Noivo -->
+<a class="botao" style="bottom:80px; right:20px;"
+href="https://wa.me/559799570616" target="_blank"></a>
+
+</div>
+
+</div>
+
+<script>
+
+function abrir(p){
+document.getElementById("p1").classList.add("oculto")
+document.getElementById("p2").classList.add("oculto")
+document.getElementById("p3").classList.add("oculto")
+
+document.getElementById("p"+p).classList.remove("oculto")
+}
+
+</script>
+
+</body>
+</html>
